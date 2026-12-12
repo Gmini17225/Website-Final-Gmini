@@ -107,6 +107,40 @@
 .svg-project-page #fly .zzz:nth-child(7) { animation-delay: 7.2s; }
 .svg-project-page #fly .zzz:nth-child(8) { animation-delay: 8.4s; }
 
+ .svg-project-page #passing-clouds {
+  transform-box: view-box;
+  transform-origin: center;
+}
+
+.svg-project-page #passing-clouds .cloud {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.svg-project-page #passing-clouds .cloud-one {
+  animation: cloud-pass 18s linear infinite;
+}
+
+.svg-project-page #passing-clouds .cloud-two {
+  animation: cloud-pass 24s linear -12s infinite;
+}
+
+.svg-project-page #passing-clouds .cloud-three {
+  animation: cloud-pass 21s linear -7s infinite;
+}
+
+.svg-project-page #passing-clouds .cloud-four {
+  animation: cloud-pass 27s linear -18s infinite;
+}
+
+.svg-project-page #passing-clouds .cloud-five {
+  animation: cloud-pass 20s linear -15s infinite;
+}
+
+.svg-project-page #passing-clouds .cloud-small {
+  scale: 0.72;
+}
+
 @keyframes svg-breathe {
   0%, 100% { transform: scale(1); }
   50% { transform: scale(1.2); }
@@ -155,6 +189,13 @@
   100% { opacity: 0; transform: translate(-6.875rem, -3.75rem) rotate(75deg); }
 }
 
+@keyframes cloud-pass {
+  0% { opacity: 0; transform: translateX(870px); }
+  8% { opacity: 1; }
+  92% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(-130px); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .svg-project-page .box svg,
   .svg-project-page #smoke,
@@ -168,7 +209,8 @@
   .svg-project-page #tire-back #tire1,
   .svg-project-page #face,
   .svg-project-page #left-hand,
-  .svg-project-page #fly .zzz { animation: none; }
+  .svg-project-page #fly .zzz,
+  .svg-project-page #passing-clouds .cloud { animation: none; }
 
   .svg-project-page #fly { transform: none; }
 }

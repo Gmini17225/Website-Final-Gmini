@@ -22,9 +22,10 @@
 .svg-project-page .box {
   display: grid;
   place-items: center;
-  inline-size: min(100%, 50rem);
+  inline-size: 100vw;
+  max-inline-size: none;
   aspect-ratio: 4 / 3;
-  margin-block: 32px;
+  margin-block: -24px 0;
   margin-inline: auto;
   overflow: hidden;
   background: var(--neutral-very-light);
